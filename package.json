@@ -9,5 +9,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/long3214/web-nang-cao.git"
+  },
+  "bugs": {
+    "url": "https://github.com/long3214/web-nang-cao/issues"
+  },
+  "homepage": "https://github.com/long3214/web-nang-cao#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
